@@ -44,7 +44,7 @@ Puff Model#1: produto inicial criado como rascunho com dados comerciais fornecid
 - [x] Ajustes funcionais iniciais e capturas de home/catálogo.
 - [x] Adotar Dawn como base funcional de desenvolvimento, aprovado pelo proprietário.
 - [ ] Importar/exportar a versão Dawn apropriada como base versionada sem sobrescrever o tema customizado.
-- [x] Curadoria aprovada; coleções manuais Poltronas (3) e Puffs (1 rascunho) criadas, ambas não publicadas.
+- [x] Curadoria aprovada; coleções Poltronas (3) e Puffs (1 rascunho) criadas, ambas não publicadas; convertidas em automáticas na fase 4.
 - [ ] Despublicar manualmente os quatro itens demonstrativos; integração bloqueou esta ação.
 - [x] Confirmar transferência e associação das quatro imagens do puff, incluindo textos alternativos.
 - [ ] Validar embalagem/frete antes da publicação.
@@ -69,4 +69,13 @@ O proprietário solicitou manter a linha de poltronas e acomodar produtos futuro
 
 O checkbox `karv_hide_empty` oculta seções sem produtos visíveis fora do editor, para não exibir produtos de demonstração. `karv_always_view_all` habilita o acesso à coleção com poucos produtos. Ambas as opções são opt-in e preservam o comportamento original dos outros usos de featured-collection. `apply-dawn-vitrine.sh` reproduz a configuração em uma exportação local compatível, após a fase 1.
 
-Verificação: JSON da home e schema validados por jq; validador Liquid aprovou `featured-collection.liquid` e `index.json`; capturas desktop/mobile confirmaram home renderizada sem vitrines vazias. Dois arquivos salvos no tema não publicado. Como as coleções Poltronas e Puffs permanecem não publicadas, as grades ainda não aparecem na prévia comum. Pendências: autorização de publicação da coleção Poltronas (não altera o tema ativo), eventual conversão das coleções em automáticas por tipo de produto e validação da vitrine com produtos visíveis. O puff permanece em rascunho, sem publicar antes da validação de frete.
+Verificação: JSON da home e schema validados por jq; validador Liquid aprovou `featured-collection.liquid` e `index.json`; capturas desktop/mobile confirmaram home renderizada sem vitrines vazias. Dois arquivos salvos no tema não publicado. Como as coleções Poltronas e Puffs permanecem não publicadas, as grades ainda não aparecem na prévia comum. Pendências: autorização de publicação da coleção Poltronas (não altera o tema ativo), conversão das coleções em automáticas por tipo de produto (concluída na fase 4) e validação da vitrine com produtos visíveis. O puff permanece em rascunho, sem publicar antes da validação de frete.
+
+## Fase 4 — Coleções automáticas (16/12/2026)
+
+O proprietário aprovou automatizar as duas coleções por tipo de produto. As coleções existentes foram atualizadas mantendo IDs, handles e vínculos das seções da home. Regras de inclusão verificadas na Shopify:
+
+- Poltronas: tipo de produto EQUALS `Poltrona` (3 produtos).
+- Puffs: tipo de produto EQUALS `Puff` (1 produto em rascunho).
+
+Cada coleção tem uma única condição, sem seleções manuais remanescentes. Novos produtos classificados com o tipo correto passarão a pertencer à coleção; a exibição na loja depende do produto ativo e publicado e da publicação da coleção. Conferência confirmou as quatro associações existentes e ambas as coleções continuam não publicadas. Nenhum título, preço, estoque, produto, tema publicado ou DNS foi alterado.
