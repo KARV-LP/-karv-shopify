@@ -35,7 +35,7 @@ Foi duplicado o Dawn publicado para um tema não publicado de desenvolvimento: *
 
 A auditoria confirmou sete itens no catálogo e dois disponíveis. Os quatro itens denominados Aparador Modular Carvalho Natural, Banco Metálico Acabamento Fosco, Poltrona Modular Tecido Luxo e Mesa de Centro Madeira Sólida pertencem à coleção de exemplo do tema. Despublicação sem exclusão autorizada pelo proprietário na fase 2. A integração bloqueou a operação de despublicação; requer execução manual no admin. Os quatro registros permanecem ativos e publicados somente na loja virtual. As poltronas Oriental Dragão Imperial, Mandala e Red Dragon exigem revisão de títulos/SKUs, disponibilidade e ficha de construção; valores comerciais e estoque não foram alterados.
 
-Puff Model#1: produto inicial criado como rascunho com dados comerciais fornecidos pelo proprietário, especificações, SEO e SKU proposto. O upload das quatro imagens selecionadas ainda não foi confirmado pela Shopify; nenhuma mídia associada na leitura de verificação. Frete e embalagem aguardam validação.
+Puff Model#1: produto inicial criado como rascunho com dados comerciais fornecidos pelo proprietário, especificações, SEO e SKU proposto. As quatro imagens selecionadas foram carregadas e associadas ao produto; a leitura de verificação confirmou a galeria na ordem 01–04 e a primeira como principal. Frete e embalagem aguardam validação.
 
 ## Próximas etapas da issue
 
@@ -46,7 +46,8 @@ Puff Model#1: produto inicial criado como rascunho com dados comerciais fornecid
 - [ ] Importar/exportar a versão Dawn apropriada como base versionada sem sobrescrever o tema customizado.
 - [x] Curadoria aprovada; coleções manuais Poltronas (3) e Puffs (1 rascunho) criadas, ambas não publicadas.
 - [ ] Despublicar manualmente os quatro itens demonstrativos; integração bloqueou esta ação.
-- [ ] Confirmar transferência das imagens e sua associação ao puff; validar embalagem/frete antes da publicação.
+- [x] Confirmar transferência e associação das quatro imagens do puff, incluindo textos alternativos.
+- [ ] Validar embalagem/frete antes da publicação.
 - [ ] Implementar vitrine de produtos selecionados, menu e contraste logo após aprovação de direção visual; não inserir dados inventados.
 - [ ] Corrigir especificações comerciais aprovadas e conferir perfis sociais.
 - [ ] Validar o visualizador 3D ou aprovar fallback, checar interações desktop/mobile e acessibilidade.
@@ -59,4 +60,4 @@ Este PR documenta uma entrega parcial de desenvolvimento. Não fecha a issue e n
 
 ## Fase 2 — 16/12/2026
 
-Dawn aprovado como base de desenvolvimento sem publicação de tema ou merge. Os dois novos agrupamentos comerciais permanecem não publicados; o novo produto está em DRAFT. A despublicação dos quatro produtos demonstrativos foi bloqueada pela segurança da integração, sem alterações realizadas. Não houve tentativa de contornar a restrição. Próximos passos: executar despublicação no admin, finalizar mídia do produto, revisar frete/checkout e integrar o tema com o catálogo aprovado. O upload das imagens foi solicitado; a consulta por data e nome não retornou arquivos, portanto o resultado ainda não foi confirmado.
+Dawn aprovado como base de desenvolvimento sem publicação de tema ou merge. Os dois novos agrupamentos comerciais permanecem não publicados; o novo produto está em DRAFT. A despublicação dos quatro produtos demonstrativos foi bloqueada pela segurança da integração, sem alterações realizadas. Não houve tentativa de contornar a restrição. Próximos passos: executar despublicação no admin, finalizar mídia do produto, revisar frete/checkout e integrar o tema com o catálogo aprovado. Após processamento, os quatro arquivos ficaram READY, foram associados e a galeria foi verificada com quatro imagens em ordem.
