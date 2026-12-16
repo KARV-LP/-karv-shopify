@@ -48,7 +48,8 @@ Puff Model#1: produto inicial criado como rascunho com dados comerciais fornecid
 - [ ] Despublicar manualmente os quatro itens demonstrativos; integração bloqueou esta ação.
 - [x] Confirmar transferência e associação das quatro imagens do puff, incluindo textos alternativos.
 - [ ] Validar embalagem/frete antes da publicação.
-- [ ] Implementar vitrine de produtos selecionados, menu e contraste logo após aprovação de direção visual; não inserir dados inventados.
+- [x] Configurar vitrine expansível na home do Dawn: Poltronas e Puffs em seções nativas vinculadas às coleções.
+- [ ] Validar as duas vitrines com coleções/produtos efetivamente publicados; configurar navegação comercial e contraste do logotipo após aprovação.
 - [ ] Corrigir especificações comerciais aprovadas e conferir perfis sociais.
 - [ ] Validar o visualizador 3D ou aprovar fallback, checar interações desktop/mobile e acessibilidade.
 - [ ] Validar pagamento, frete por CEP, consentimento e checkout em condição autorizada.
@@ -61,3 +62,11 @@ Este PR documenta uma entrega parcial de desenvolvimento. Não fecha a issue e n
 ## Fase 2 — 16/12/2026
 
 Dawn aprovado como base de desenvolvimento sem publicação de tema ou merge. Os dois novos agrupamentos comerciais permanecem não publicados; o novo produto está em DRAFT. A despublicação dos quatro produtos demonstrativos foi bloqueada pela segurança da integração, sem alterações realizadas. Não houve tentativa de contornar a restrição. Próximos passos: executar despublicação no admin, finalizar mídia do produto, revisar frete/checkout e integrar o tema com o catálogo aprovado. Após processamento, os quatro arquivos ficaram READY, foram associados e a galeria foi verificada com quatro imagens em ordem.
+
+## Fase 3 — Vitrine expansível (16/12/2026)
+
+O proprietário solicitou manter a linha de poltronas e acomodar produtos futuros. O tema Dawn de desenvolvimento agora possui duas instâncias nativas de `featured-collection`, configuradas pela coleção escolhida no editor em vez de SKUs fixos. Cada seção comporta até seis produtos, três colunas no desktop e duas no mobile, com imagem quadrada sem cortar o produto (o tratamento da fase 1 permanece). O link Ver todos está disponível mesmo com poucos produtos. O título do banner principal foi ampliado para “Mobiliário de design autoral”.
+
+O checkbox `karv_hide_empty` oculta seções sem produtos visíveis fora do editor, para não exibir produtos de demonstração. `karv_always_view_all` habilita o acesso à coleção com poucos produtos. Ambas as opções são opt-in e preservam o comportamento original dos outros usos de featured-collection. `apply-dawn-vitrine.sh` reproduz a configuração em uma exportação local compatível, após a fase 1.
+
+Verificação: JSON da home e schema validados por jq; validador Liquid aprovou `featured-collection.liquid` e `index.json`; capturas desktop/mobile confirmaram home renderizada sem vitrines vazias. Dois arquivos salvos no tema não publicado. Como as coleções Poltronas e Puffs permanecem não publicadas, as grades ainda não aparecem na prévia comum. Pendências: autorização de publicação da coleção Poltronas (não altera o tema ativo), eventual conversão das coleções em automáticas por tipo de produto e validação da vitrine com produtos visíveis. O puff permanece em rascunho, sem publicar antes da validação de frete.
