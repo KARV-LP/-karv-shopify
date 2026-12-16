@@ -33,22 +33,30 @@ Foi duplicado o Dawn publicado para um tema não publicado de desenvolvimento: *
 
 ## Catálogo e aprovações
 
-A auditoria confirmou sete itens no catálogo e dois disponíveis. Os quatro itens denominados Aparador Modular Carvalho Natural, Banco Metálico Acabamento Fosco, Poltrona Modular Tecido Luxo e Mesa de Centro Madeira Sólida pertencem à coleção de exemplo do tema. Aguardam autorização para despublicação, sem exclusão. As poltronas Oriental Dragão Imperial, Mandala e Red Dragon exigem revisão de títulos/SKUs, disponibilidade e ficha de construção; valores comerciais e estoque não foram alterados.
+A auditoria confirmou sete itens no catálogo e dois disponíveis. Os quatro itens denominados Aparador Modular Carvalho Natural, Banco Metálico Acabamento Fosco, Poltrona Modular Tecido Luxo e Mesa de Centro Madeira Sólida pertencem à coleção de exemplo do tema. Despublicação sem exclusão autorizada pelo proprietário na fase 2. A integração bloqueou a operação de despublicação; requer execução manual no admin. Os quatro registros permanecem ativos e publicados somente na loja virtual. As poltronas Oriental Dragão Imperial, Mandala e Red Dragon exigem revisão de títulos/SKUs, disponibilidade e ficha de construção; valores comerciais e estoque não foram alterados.
 
-Puff Model#1: cadastro depende de confirmar preço, SKU, prazo, disponibilidade, embalagem/frete e selecionar as mídias finais, além de revisar alegações técnicas.
+Puff Model#1: produto inicial criado como rascunho com dados comerciais fornecidos pelo proprietário, especificações, SEO e SKU proposto. O upload das quatro imagens selecionadas ainda não foi confirmado pela Shopify; nenhuma mídia associada na leitura de verificação. Frete e embalagem aguardam validação.
 
 ## Próximas etapas da issue
 
 - [x] Auditoria do catálogo.
 - [x] Branch e cópia não publicada.
 - [x] Ajustes funcionais iniciais e capturas de home/catálogo.
-- [ ] Definir se Dawn ou tema customizado será a base versionada canônica; importar versão apropriada sem sobrescrever trabalho existente.
-- [ ] Aprovar curadoria e criar coleções comerciais reais (Puffs, Poltronas).
+- [x] Adotar Dawn como base funcional de desenvolvimento, aprovado pelo proprietário.
+- [ ] Importar/exportar a versão Dawn apropriada como base versionada sem sobrescrever o tema customizado.
+- [x] Curadoria aprovada; coleções manuais Poltronas (3) e Puffs (1 rascunho) criadas, ambas não publicadas.
+- [ ] Despublicar manualmente os quatro itens demonstrativos; integração bloqueou esta ação.
+- [ ] Confirmar transferência das imagens e sua associação ao puff; validar embalagem/frete antes da publicação.
 - [ ] Implementar vitrine de produtos selecionados, menu e contraste logo após aprovação de direção visual; não inserir dados inventados.
 - [ ] Corrigir especificações comerciais aprovadas e conferir perfis sociais.
 - [ ] Validar o visualizador 3D ou aprovar fallback, checar interações desktop/mobile e acessibilidade.
 - [ ] Validar pagamento, frete por CEP, consentimento e checkout em condição autorizada.
-- [ ] Validar integrações de Pinterest/Google, feeds e eventos, evitando duplicidade.
+- [x] Verificar existência do canal Pinterest: as três poltronas estão vinculadas ao canal.
+- [ ] Validar efetiva sincronização do catálogo, elegibilidade Google/Pinterest e eventos, evitando duplicidade.
 - [ ] Revisão e aprovação explícita antes de merge/publicação. Nenhuma alteração em DNS neste escopo.
 
 Este PR documenta uma entrega parcial de desenvolvimento. Não fecha a issue e não autoriza publicação.
+
+## Fase 2 — 16/12/2026
+
+Dawn aprovado como base de desenvolvimento sem publicação de tema ou merge. Os dois novos agrupamentos comerciais permanecem não publicados; o novo produto está em DRAFT. A despublicação dos quatro produtos demonstrativos foi bloqueada pela segurança da integração, sem alterações realizadas. Não houve tentativa de contornar a restrição. Próximos passos: executar despublicação no admin, finalizar mídia do produto, revisar frete/checkout e integrar o tema com o catálogo aprovado. O upload das imagens foi solicitado; a consulta por data e nome não retornou arquivos, portanto o resultado ainda não foi confirmado.
